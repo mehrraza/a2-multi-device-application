@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta name="description" content="RUN ERA - Premium footwear engineered for speed and designed for power. Shop the latest collection of running shoes.">
+  <meta name="theme-color" content="#c5a059">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  
+  <title>RUN ERA | premium footwear</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<nav class="navbar">
+  <div class="logo">RUN ERA</div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#shop">Shop</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="nav-buttons">
+    <button class="toggle-btn" id="themeToggle">🌙</button>
+    <button class="gold-btn" id="loginBtn">Login</button>
+    <button class="gold-btn" id="signupBtn">Sign Up</button>
+    <button class="gold-btn" id="cartToggle">Cart 🛒</button>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>RUN ERA</h1>
+    <p>Engineered for Speed. Designed for Power.</p>
+    <a href="#shop" class="gold-btn" style="text-decoration: none; display: inline-block;">Shop Now</a>
+  </div>
+</section>
+
+
+<section id="shop" class="products">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&auto=format" alt="Run Alpha shoe">
+    <h3>Run Alpha</h3>
+    <p>$180</p>
+    <button class="primary add-to-cart" data-name="Run Alpha" data-price="180">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&auto=format" alt="Run Phantom shoe">
+    <h3>Run Phantom</h3>
+    <p>$210</p>
+    <button class="primary add-to-cart" data-name="Run Phantom" data-price="210">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&auto=format" alt="Run book shoe">
+    <h3>Run book</h3>
+    <p>$150</p>
+    <button class="primary add-to-cart" data-name="Run book" data-price="150">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="images/th.webp" alt="Run Era shoe">
+    <h3>Run Era</h3>
+    <p>$120</p>
+    <button class="primary add-to-cart" data-name="Run Era" data-price="120">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=400&auto=format" alt="Run Edition shoe">
+    <h3>Run Edition</h3>
+    <p>$115</p>
+    <button class="primary add-to-cart" data-name="Run Edition" data-price="115">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&auto=format" alt="Run bull shoe">
+    <h3>Run bull</h3>
+    <p>$100</p>
+    <button class="primary add-to-cart" data-name="Run bull" data-price="100">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1605408499391-6368c628ef42?w=400&auto=format" alt="Run Air shoe">
+    <h3>Run Air</h3>
+    <p>$160</p>
+    <button class="primary add-to-cart" data-name="Run Air" data-price="160">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=400&auto=format" alt="Run Force shoe">
+    <h3>Run Force</h3>
+    <p>$160</p>
+    <button class="primary add-to-cart" data-name="Run Force" data-price="160">Add to Cart</button>
+  </div>
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400&auto=format" alt="Run manx shoe">
+    <h3>Run manx</h3>
+    <p>$100</p>
+    <button class="primary add-to-cart" data-name="Run manx" data-price="100">Add to Cart</button>
+  </div>
+</section>
+
+<div class="cart-panel" id="cartPanel">
+  <h3>Your Cart</h3>
+  <ul id="cartItems"></ul>
+  <div id="total">Total: $0</div>
+
+
+  <div class="payment-methods">
+    <h4>💳 Payment method</h4>
+    <div class="payment-options">
+      <div class="payment-card" data-method="visa">
+        <img src="images/1252527-3840x2160-desktop-4k-visa-card-background-photo.jpg" alt="visa"> Visa
+      </div>
+      <div class="payment-card" data-method="mastercard">
+        <img src="images/OIP (5).webp" alt="mastercard"> Master
+      </div>
+      <div class="payment-card" data-method="amex">
+        <img src="images/OIP (6).webp" alt="amex"> Amex
+      </div>
+      <div class="payment-card" data-method="cash">
+        <span style="font-size:1.5rem;">💵</span> Cash
+      </div>
+    </div>
+    <p style="font-size:0.85rem; opacity:0.7; text-align:left;">🔒 secure checkout</p>
+  </div>
+  <button class="checkout-btn" id="fakeCheckout">Checkout</button>
+</div>
+
+<div class="modal-overlay" id="loginModal">
+  <div class="login-modal">
+    <h2>🔐 LOGIN</h2>
+    <input type="email" placeholder="email" class="input-field" id="loginEmail" value="user@runera.com">
+    <input type="password" placeholder="password" class="input-field" id="loginPassword" value="password123">
+    <button class="login-btn" id="loginSubmitBtn">Login →</button>
+    <div class="modal-footer">
+      <span class="modal-link" id="switchToSignup">Don't have an account? Sign up</span>
+      <span class="close-modal" id="closeLogin">close</span>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="signupModal">
+  <div class="login-modal">
+    <h2>📝 SIGN UP</h2>
+    <input type="text" placeholder="full name" class="input-field" id="signupName">
+    <input type="email" placeholder="email" class="input-field" id="signupEmail">
+    <input type="password" placeholder="password" class="input-field" id="signupPassword">
+    <input type="password" placeholder="confirm password" class="input-field" id="signupConfirm">
+    <button class="login-btn" id="signupSubmitBtn">Create Account →</button>
+    <div class="modal-footer">
+      <span class="modal-link" id="switchToLogin">Already have an account? Login</span>
+      <span class="close-modal" id="closeSignup">close</span>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="welcomeModal">
+  <div class="login-modal" style="text-align: center;">
+    <h2>👋 WELCOME!</h2>
+    <p id="welcomeMessage" style="margin: 2rem 0; font-size: 1.2rem;"></p>
+    <button class="login-btn" id="closeWelcome">Continue Shopping →</button>
+  </div>
+</div>
+
+
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+    <div class="contact-info">
+      <h2>GET IN TOUCH</h2>
+      <p style="margin-bottom: 2rem; opacity: 0.8;">Questions? Our team is ready to help you find your perfect run.</p>
+      <div class="contact-details">
+        <div class="contact-item">
+          <span class="contact-icon">📍</span>
+          <span>124 Fleet Street, London EC4A 2DQ, UK</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">📞</span>
+          <span>+971 565888106</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">✉️</span>
+          <span>hello@runera.com</span>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon">🕒</span>
+          <span>Mon-Fri 9am - 6pm</span>
+        </div>
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>Send a message</h3>
+      <form id="contactForm">
+        <div class="form-group">
+          <input type="text" placeholder="Your name" id="contactName" required>
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Email address" id="contactEmail" required>
+        </div>
+        <div class="form-group">
+          <textarea placeholder="How can we help?" id="contactMessage" required></textarea>
+        </div>
+        <button type="submit">Send message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- toast message -->
+<div class="toast-msg" id="toast">Message sent successfully!</div>
+
+<footer>
+  <h2>RUN ERA</h2>
+  <p>© 2026 Run Era. Built for the Fearless.</p>
+</footer>
+
+<script src="index.js"></script>
+</body>
+</html>
